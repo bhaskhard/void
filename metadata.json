@@ -1,0 +1,6 @@
+{
+  "name": "శూన్యం - The Infinite Void",
+  "description": "An interactive philosophical journey through the allegory of the Child, Mother (Cosmic Energy), Father (Paramatma/Guru), the 8 Chakras (Ashta Lakshmi), and the 9th Gate to the Infinite Void.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

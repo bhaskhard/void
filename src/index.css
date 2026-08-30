@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-dark: #0D0D0B;
+    --bg-card: #161614;
+    --bg-surface: #1E1E1B;
+    --gold: #C5A267;
+    --gold-light: #E4C88E;
+    --gold-dim: rgba(197, 162, 103, 0.15);
+    --parchment: #E0DCCF;
+    --parchment-muted: rgba(224, 220, 207, 0.7);
+  }
+
+  body {
+    background-color: #0D0D0B;
+    color: #E0DCCF;
+    font-family: 'Noto Serif Telugu', 'Playfair Display', Georgia, serif;
+  }
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-sans-editorial {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.font-telugu {
+  font-family: 'Noto Serif Telugu', 'Playfair Display', serif;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0D0D0B;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(197, 162, 103, 0.3);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(197, 162, 103, 0.6);
+}
+
+/* Subtle glow effects for void / light transitions */
+.glow-gold {
+  box-shadow: 0 0 35px -5px rgba(197, 162, 103, 0.25);
+}
+
+.glow-void {
+  box-shadow: inset 0 0 60px 20px rgba(0, 0, 0, 0.95);
+}
+
